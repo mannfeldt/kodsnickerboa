@@ -218,9 +218,14 @@ the shelf in the header (`<nav class="shelf">`).
   move it up as a normal `piece`.
 - Nutrimons sits under "On the workbench" as an early build and is shown on
   the shelf as an uncut block of wood (`.wood-block`).
-- Widas Mattekasse and Fikakassan also sit under "On the workbench", with their
-  own icons, and link to their landing pages at `widasmattekasse/` and
-  `fikakassan/`.
+- Fikakassan and Widas Mattekasse sit under "On the shelf" and link to their
+  landing pages at `fikakassan/` and `widasmattekasse/` and to their web apps.
+  Fikakassan's screenshots are the phone screenshots in
+  `fikakassan/assets/screens/`. Widas Mattekasse's is
+  `assets/images/widasmattekasse-welcome.webp`, a 390 × 844 capture of the web
+  app's welcome screen.
+- The project entries do not link to the privacy policies; those links are in
+  the footer only.
 - The shelf is sized for seven icons (`.shelf` width and `grid-template-columns`
   in `styles.css`). An eighth needs both changed, and a check at 320 px wide,
   where the labels are condensed to fit.

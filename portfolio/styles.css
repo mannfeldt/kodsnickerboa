@@ -192,7 +192,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
   align-items: start;
 }
 
-.lead-case .case-split { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); }
+.lead-case .case-split, .case-split--shots { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); }
 .details-grid { padding-top: clamp(1.15rem, 3vw, 2.5rem); border-top: 1px solid var(--rule); }
 
 .copy { display: grid; gap: .75rem; }
@@ -257,7 +257,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
 .kleer-stores strong { color: var(--ink); }
 .kleer-usage__date { font-size: .8125rem; }
 
-.kleer-shots {
+.kleer-shots, .fikakassan-shots {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(.55rem, 1.5vw, 1rem);
@@ -266,17 +266,19 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
   border-radius: .85rem;
 }
 
-.kleer-shots a {
+.fikakassan-shots { background: #fff1bf; }
+
+.kleer-shots a, .fikakassan-shots a {
   display: block;
   border-radius: .6rem;
 }
 
-.kleer-shots img {
+.kleer-shots img, .fikakassan-shots img {
   width: 100%;
   border-radius: inherit;
 }
 
-.kleer-shots figcaption {
+.kleer-shots figcaption, .fikakassan-shots figcaption {
   margin-top: .55rem;
   color: var(--ink);
   font-size: .875rem;
@@ -382,7 +384,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
 .cv-link { padding: .55rem .95rem; border: 1px solid var(--honey); border-radius: .45rem; font-weight: 700; }
 
 @media (max-width: 50rem) {
-  .hero, .lead-case .case-split { grid-template-columns: minmax(0, 1fr); }
+  .hero, .lead-case .case-split, .case-split--shots { grid-template-columns: minmax(0, 1fr); }
   .index { max-width: 32rem; }
 }
 

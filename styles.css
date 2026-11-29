@@ -495,11 +495,25 @@ h2 {
 
 .piece__media--promopalsbali {
   --media-bg: #283b34;
+}
+
+.piece__media--fikakassan {
+  --media-bg: #26251d;
+}
+
+.piece__media--widasmattekasse {
+  --media-bg: #24483f;
+}
+
+/* A single phone screenshot, centred. */
+.piece__media--promopalsbali,
+.piece__media--widasmattekasse {
   display: grid;
   justify-items: center;
 }
 
-.piece__media--promopalsbali img {
+.piece__media--promopalsbali img,
+.piece__media--widasmattekasse img {
   width: min(100%, 15rem);
   border-radius: 1rem;
 }
