@@ -171,6 +171,14 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
 
 .case:last-child { border-bottom: 0; }
 
+.approach {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr);
+  align-items: start;
+}
+
+.approach h2 { font-size: clamp(2.1rem, 4.4vw, 3.6rem); color: var(--red); }
+.approach p { max-width: 66ch; font-size: clamp(1.0625rem, 1.6vw, 1.2rem); line-height: 1.7; }
+
 .case-head {
   display: grid;
   gap: .65rem;
@@ -384,7 +392,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
 .cv-link { padding: .55rem .95rem; border: 1px solid var(--honey); border-radius: .45rem; font-weight: 700; }
 
 @media (max-width: 50rem) {
-  .hero, .lead-case .case-split, .case-split--shots { grid-template-columns: minmax(0, 1fr); }
+  .hero, .approach, .lead-case .case-split, .case-split--shots { grid-template-columns: minmax(0, 1fr); }
   .index { max-width: 32rem; }
 }
 
