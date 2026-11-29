@@ -705,6 +705,47 @@ h3 {
   padding-left: 0;
 }
 
+/* Store releases that are not out yet: the outline of a button, drawn in pencil. */
+.pending-stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 0.8rem;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.store-pending {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.62rem 1rem;
+  border: 2px dashed color-mix(in srgb, var(--ink-soft) 55%, transparent);
+  border-radius: 11px;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.store-pending::before {
+  width: 0.55rem;
+  height: 0.55rem;
+  flex: none;
+  content: "";
+  border: 2px solid var(--pine-deep);
+  border-radius: 50%;
+  background: var(--pine);
+}
+
+.store-pending__tag {
+  padding-left: 0.55rem;
+  border-left: 1px solid var(--rule);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .credit {
   margin-top: 1rem;
   color: var(--ink-soft);
