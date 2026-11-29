@@ -169,30 +169,34 @@ to serve it.
 
 ## CV
 
-Emil's CV is at <https://kodsnickerboa.com/cv/>, in English and Swedish, with a
-light and a dark mode. It is written by hand in `cv/index.html`, `cv/styles.css`
-and `cv/script.js`. The CV and product portfolio link to each other in the selected language.
+Emil's CV is at <https://kodsnickerboa.com/cv/> (English) and
+<https://kodsnickerboa.com/cv/sv/> (Swedish), with a light and a dark mode. It
+is written by hand: one HTML file per language (`cv/index.html` and
+`cv/sv/index.html`) and a shared `cv/styles.css` and `cv/script.js`. The CV and
+product portfolio link to each other in the selected language.
 The portfolio has one HTML file per language and a shared stylesheet under `portfolio/`.
 Update both HTML files when changing a case.
 
-- Both languages are in the markup. Every translated text appears twice, once with
-  `lang="en"` and once with `lang="sv"`, and CSS hides the one that is not chosen.
-  A new text needs both.
-- The language is taken from `?lang=sv` or `?lang=en` in the address, then from the
-  visitor's last choice, then from the browser's language. To send someone the
-  Swedish CV, link to `/cv/?lang=sv`.
-- Each role is an `<article class="entry">`. Its `data-start` and `data-end`
-  (`YYYY-MM`; leave `data-end` empty for the current role) place it on the ruler
-  at the top and give its length. `data-short-en` and `data-short-sv` are its
-  labels on the ruler.
-- `data-tech` on an entry lists the technologies used there, as keys separated by
-  spaces. They must match the `data-tech` of the buttons in the entry's own tag
-  list and in the Skills column, which is what makes picking a technology
-  highlight the roles it was used in. A new technology needs a button in both
-  places.
-- The PDF button opens the browser's print dialog. The print styles give a plain,
-  light CV in the chosen language, without the ruler.
-- Without JavaScript the page shows the English text and no ruler.
+- Each language is its own static page, so the text can be read without
+  JavaScript. A change to the CV needs to be made in both files.
+- Old links to `/cv/?lang=sv` are sent on to `/cv/sv/` by a small script in the
+  page head.
+- Each role is an `<article class="item">` with its dates, title, employer, text
+  and a list of technologies (`<ul class="tags">`).
+- The PDF link downloads `cv/emil-mannfeldt-cv-en.pdf` or
+  `cv/emil-mannfeldt-cv-sv.pdf`. They are printed from the pages with Chrome.
+  After every change to the CV, run this from the repository root and commit
+  the two PDFs:
+
+  ```sh
+  scripts/build-cv-pdf.sh
+  ```
+
+- The print styles give a plain, light A4 page without the navigation. They use
+  a system font and no letter-spacing on headings, because CV parsers read the
+  Inter web font and spaced headings as broken words.
+- Links inside the CV text use full `https://kodsnickerboa.com/...` addresses,
+  so that they also work from the PDF.
 
 ## Local preview
 

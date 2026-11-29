@@ -1,39 +1,39 @@
 <!doctype html>
-<html lang="en" data-lang="en">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#ffffff" />
   <meta name="description"
-    content="CV of Emil Mannfeldt, Product Engineer and Lead Mobile Developer at Kleer Group AB. Experience, education, skills and side projects, in English and Swedish." />
+    content="CV of Emil Mannfeldt, Product Engineer and Lead Mobile Developer at Kleer Group AB. Experience, education, skills and side projects." />
   <link rel="canonical" href="https://kodsnickerboa.com/cv/" />
+  <link rel="alternate" hreflang="en" href="https://kodsnickerboa.com/cv/" />
+  <link rel="alternate" hreflang="sv" href="https://kodsnickerboa.com/cv/sv/" />
   <meta property="og:title" content="Emil Mannfeldt — CV" />
   <meta property="og:url" content="https://kodsnickerboa.com/cv/" />
   <meta property="og:description" content="Product Engineer and Lead Mobile Developer at Kleer Group AB." />
   <meta property="og:type" content="profile" />
   <title>Emil Mannfeldt — CV</title>
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="/cv/styles.css" />
 
-  <!-- Set language and theme before the first paint. -->
+  <!-- Send old /cv/?lang=sv links to the Swedish page, and set the theme before the first paint. -->
   <script>
     (function () {
       var root = document.documentElement;
-      var stored = {};
+      if (new URLSearchParams(location.search).get("lang") === "sv") {
+        location.replace("/cv/sv/");
+        return;
+      }
       try {
-        stored.lang = localStorage.getItem("cv-lang");
-        stored.theme = localStorage.getItem("cv-theme");
+        var theme = localStorage.getItem("cv-theme");
+        if (theme === "light" || theme === "dark") root.dataset.theme = theme;
       } catch (e) { }
-      var lang = new URLSearchParams(location.search).get("lang") || stored.lang || ((navigator.language || "").toLowerCase().indexOf("sv") === 0 ? "sv" : "en");
-      if (lang !== "sv") lang = "en";
-      root.lang = lang;
-      root.dataset.lang = lang;
-      if (stored.theme === "light" || stored.theme === "dark") root.dataset.theme = stored.theme;
       root.classList.add("js");
     })();
   </script>
@@ -42,41 +42,43 @@
 
 <body>
   <div class="top">
-    <a class="top__home" lang="en" href="/portfolio/">Portfolio</a>
-    <a class="top__home" lang="sv" href="/portfolio/sv/">Portfolio</a>
+    <a class="top__home" href="/portfolio/">Portfolio</a>
 
     <div class="controls">
-      <div class="lang" role="group" aria-label="Language / Språk">
-        <button type="button" data-set-lang="en" aria-pressed="true" title="English">EN</button>
-        <button type="button" data-set-lang="sv" aria-pressed="false" title="Svenska">SV</button>
-      </div>
-      <button type="button" class="control" id="theme-toggle" aria-label="Switch between light and dark mode">
+      <nav class="lang" aria-label="Language">
+        <a href="/cv/" lang="en" hreflang="en" aria-current="page" title="English">EN</a>
+        <a href="/cv/sv/" lang="sv" hreflang="sv" title="Svenska">SV</a>
+      </nav>
+      <button type="button" class="control" id="theme-toggle" aria-label="Switch between light and dark mode"
+        title="Switch between light and dark mode">
         <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
           <circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5" />
           <path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor" />
         </svg>
       </button>
-      <button type="button" class="control" id="print">PDF</button>
+      <a class="control" href="/cv/emil-mannfeldt-cv-en.pdf" download aria-label="Download the CV as a PDF"
+        title="Download the CV as a PDF">PDF</a>
     </div>
   </div>
 
   <main class="cv">
     <header class="head">
       <h1>Emil Mannfeldt</h1>
-      <p class="role">
-        Product Engineer / Lead Mobile Developer
-        <span class="role__at"><span lang="en">at</span><span lang="sv">på</span> Kleer Group AB</span>
-      </p>
+      <p class="role">Product Engineer / Lead Mobile Developer at Kleer Group AB</p>
     </header>
 
     <aside class="side">
       <section class="sec sec--contact" aria-labelledby="contact-title">
-        <h2 id="contact-title"><span lang="en">Contact</span><span lang="sv">Kontakt</span></h2>
+        <h2 id="contact-title">Contact</h2>
         <div class="sec__body">
           <ul class="contact">
             <li>
-              <span class="contact__label"><span lang="en">Email</span><span lang="sv">E-post</span></span>
+              <span class="contact__label">Email</span>
               <a href="mailto:hello@kodsnickerboa.com">hello@kodsnickerboa.com</a>
+            </li>
+            <li>
+              <span class="contact__label">LinkedIn</span>
+              <a href="https://se.linkedin.com/in/mannfeldt" rel="noopener">linkedin.com/in/mannfeldt</a>
             </li>
             <li>
               <span class="contact__label">GitHub</span>
@@ -84,32 +86,32 @@
             </li>
             <li>
               <span class="contact__label">Portfolio</span>
-              <a lang="en" href="/portfolio/">kodsnickerboa.com/portfolio</a>
-              <a lang="sv" href="/portfolio/sv/">kodsnickerboa.com/portfolio/sv</a>
+              <a href="https://kodsnickerboa.com/portfolio/">kodsnickerboa.com/portfolio</a>
             </li>
             <li>
-              <span class="contact__label"><span lang="en">Based in</span><span lang="sv">Bor i</span></span>
-              <span><span lang="en">Sweden</span><span lang="sv">Sverige</span></span>
+              <span class="contact__label">Based in</span>
+              <span>Sweden · open to remote</span>
             </li>
           </ul>
         </div>
       </section>
 
       <section class="sec sec--skills" aria-labelledby="skills-title">
-        <h2 id="skills-title"><span lang="en">Skills</span><span lang="sv">Kompetenser</span></h2>
+        <h2 id="skills-title">Skills</h2>
         <div class="sec__body skills">
           <div class="skills__group">
-            <h3><span lang="en">Languages and back end</span><span lang="sv">Språk och backend</span></h3>
+            <h3>Languages and back end</h3>
             <ul class="tags">
               <li>Java</li>
               <li>JavaScript</li>
               <li>Dart</li>
               <li>SQL</li>
               <li>Node.js</li>
+              <li>REST APIs</li>
             </ul>
           </div>
           <div class="skills__group">
-            <h3><span lang="en">Web</span><span lang="sv">Webb</span></h3>
+            <h3>Web</h3>
             <ul class="tags">
               <li>HTML</li>
               <li>CSS</li>
@@ -119,18 +121,31 @@
             </ul>
           </div>
           <div class="skills__group">
-            <h3><span lang="en">Mobile, games and cloud</span><span lang="sv">Mobil, spel och moln</span></h3>
+            <h3>Mobile, games and cloud</h3>
             <ul class="tags">
               <li>Flutter</li>
-              <li>Unity</li>
+              <li>iOS</li>
+              <li>Android</li>
+              <li>App Store and Google Play releases</li>
               <li>Firebase</li>
+              <li>Unity</li>
             </ul>
           </div>
           <div class="skills__group">
-            <h3><span lang="en">Tools and workflow</span><span lang="sv">Verktyg och arbetssätt</span></h3>
+            <h3>Tools and workflow</h3>
             <ul class="tags">
               <li>Claude Code</li>
+              <li>AI agents</li>
+              <li>CI/CD</li>
+              <li>Git</li>
               <li>Docker</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>Spoken languages</h3>
+            <ul class="tags">
+              <li>Swedish (native)</li>
+              <li>English (fluent)</li>
             </ul>
           </div>
         </div>
@@ -139,9 +154,9 @@
 
     <div class="main">
       <section class="sec sec--profile" aria-labelledby="profile-title">
-        <h2 id="profile-title"><span lang="en">Profile</span><span lang="sv">Profil</span></h2>
+        <h2 id="profile-title">Profile</h2>
         <div class="sec__body">
-          <p class="lede" lang="en">
+          <p class="lede">
             Product engineer and mobile development lead with
             <span data-years-since="2015-09">11</span> years of professional experience. I began as a full-stack
             Java and web developer in the public sector, building systems for government and healthcare. At Kleer,
@@ -149,108 +164,86 @@
             building the right products with closer user collaboration. In my spare time, I design, build, and
             publish my own games and apps. I also enjoy sports and finding peace in nature.
           </p>
-          <p class="lede" lang="sv">
-            Product engineer och lead inom mobilutveckling med
-            <span data-years-since="2015-09">11</span> års yrkeserfarenhet. Jag började som fullstackutvecklare inom
-            Java och webb. På Kleer leder
-            jag mobilutvecklingen och fokuserar på AI-först och agentbaserade arbetssätt, utvecklarupplevelse och
-            produktutveckling i nära samarbete med användarna. På fritiden designar, bygger och ger jag ut egna spel
-            och appar. Jag gillar också sport och att hitta lugn ute i naturen.
-          </p>
         </div>
       </section>
 
       <section class="sec sec--experience" aria-labelledby="experience-title">
-        <h2 id="experience-title"><span lang="en">Experience</span><span lang="sv">Erfarenhet</span></h2>
+        <h2 id="experience-title">Experience</h2>
         <div class="sec__body">
           <article class="item">
-            <p class="item__dates">
-              <span lang="en">Jan 2026 – Present</span><span lang="sv">jan. 2026 – nu</span>
-            </p>
+            <p class="item__dates">Jan 2026 – Present</p>
             <div class="item__main">
-              <h3 class="item__title"><span lang="en">Product Engineer</span><span lang="sv">Product Engineer</span>
-              </h3>
+              <h3 class="item__title">Product Engineer</h3>
               <p class="item__org">Kleer Group AB</p>
-              <p class="item__text" lang="en">
-                Continued to lead mobile development while shifting my day-to-day focus from writing code to
-                AI-first, agentic development. I build automation and development skills, improve the developer
-                experience, and take a broader product perspective to prioritize the right work in close collaboration
-                with users.
+              <p class="item__text">
+                I lead mobile development and have moved my day-to-day work from writing code to directing AI
+                agents. I build agent skills and automation for the development workflow, improve the developer
+                experience, and take a broader product perspective, prioritising the right work in close
+                collaboration with users.
               </p>
-              <p class="item__text" lang="sv">
-                Fortsatte att leda mobilutvecklingen, samtidigt som det dagliga arbetet skiftade från att skriva kod
-                till AI-först och agentdriven utveckling. Jag bygger automation och utvecklingsförmågor, förbättrar
-                utvecklarupplevelsen och tar ett bredare produktperspektiv för att prioritera rätt arbete i nära
-                samarbete med användarna.
-              </p>
+              <ul class="tags">
+                <li>Claude Code</li>
+                <li>AI agents</li>
+                <li>Flutter</li>
+                <li>Dart</li>
+              </ul>
             </div>
           </article>
 
           <article class="item">
-            <p class="item__dates">
-              <span lang="en">Sep 2020 – Dec 2025</span><span lang="sv">sep. 2020 – dec. 2025</span>
-            </p>
+            <p class="item__dates">Sep 2020 – Dec 2025</p>
             <div class="item__main">
-              <h3 class="item__title"><span lang="en">Lead Mobile Developer</span><span lang="sv">Lead
-                  Mobile Developer</span></h3>
+              <h3 class="item__title">Lead Mobile Developer</h3>
               <p class="item__org">Kleer Group AB</p>
-              <p class="item__text" lang="en">
-                Took end-to-end responsibility for Kleer's mobile app, leading its design and development through
-                final release on the App Store and Google Play.
+              <p class="item__text">
+                Sole developer of Kleer's mobile app for iOS and Android, where employees and managers handle time
+                reports, expenses and payroll. The app has 10,000+ monthly active users and is rated 4.8 on both
+                the App Store and Google Play.
               </p>
-              <p class="item__text" lang="sv">
-                Tog ett helhetsansvar för Kleers mobilapp och ledde arbetet från design och utveckling till lansering
-                på App Store och Google Play.
-              </p>
+              <ul class="item__list">
+                <li>Owned the app end to end: planning, prioritisation, design, architecture, development, testing
+                  and releases.</li>
+                <li>Ran product demos, met customers and followed up on their feedback.</li>
+              </ul>
+              <ul class="tags">
+                <li>Flutter</li>
+                <li>Dart</li>
+                <li>iOS</li>
+                <li>Android</li>
+              </ul>
             </div>
           </article>
 
           <article class="item">
-            <p class="item__dates">
-              <span lang="en">Sep 2019 – Aug 2020</span><span lang="sv">sep. 2019 – aug. 2020</span>
-            </p>
+            <p class="item__dates">Sep 2019 – Aug 2020</p>
             <div class="item__main">
-              <h3 class="item__title"><span lang="en">Flutter Developer</span><span lang="sv">Flutter Developer</span>
-              </h3>
+              <h3 class="item__title">Flutter Developer</h3>
               <p class="item__org">Kleer Group AB</p>
-              <p class="item__text" lang="en">
+              <p class="item__text">
                 Joined Kleer to establish an in-house mobile app team and replace the previously outsourced app with
                 a Flutter rebuild. Worked alongside specialist consultants in the early stages, gradually transferring
                 knowledge and ownership to the in-house team.
               </p>
-              <p class="item__text" lang="sv">
-                Började på Kleer för att bygga upp ett internt mobilteam och ersätta den tidigare outsourcade appen
-                med en nyutveckling i Flutter. Arbetade tillsammans med specialistkonsulter i projektets tidiga skede
-                och överförde successivt kunskap och ansvar till det interna teamet.
-              </p>
+              <ul class="tags">
+                <li>Flutter</li>
+                <li>Dart</li>
+              </ul>
             </div>
           </article>
 
           <article class="item">
-            <p class="item__dates">
-              <span lang="en">Nov 2017 – Sep 2019</span><span lang="sv">nov. 2017 – sep. 2019</span>
-            </p>
+            <p class="item__dates">Nov 2017 – Sep 2019</p>
             <div class="item__main">
-              <h3 class="item__title">
-                <span lang="en">Full Stack Developer</span><span lang="sv">Full Stack Developer</span>
-              </h3>
+              <h3 class="item__title">Full Stack Developer</h3>
               <p class="item__org">
                 Region Sörmland IT
-                <span class="item__note">
-                  <span lang="en">(formerly D-data AB)</span><span lang="sv">(tidigare D-data AB)</span>
-                </span>
+                <span class="item__note">(formerly D-data AB)</span>
               </p>
-              <p class="item__text" lang="en">
+              <p class="item__text">
                 Full-time consultant on R7e-arkiv, a joint initiative between several Swedish regions. I was part
                 of a small, distributed team that developed and maintained several products for the healthcare and
                 government sector. The work was mostly project-based, and I was usually involved from the first
                 requirements to the final delivery.
-              </p>
-              <p class="item__text" lang="sv">
-                Konsult på heltid i R7e-arkiv, ett samarbete mellan flera svenska regioner. Jag ingick i ett litet,
-                distribuerat team som utvecklade och förvaltade flera produkter för vården och offentlig sektor.
-                Arbetet var till största delen projektbaserat, och jag var oftast med från de första kraven till
-                färdig leverans.
               </p>
               <ul class="tags">
                 <li>Java</li>
@@ -264,23 +257,13 @@
           </article>
 
           <article class="item">
-            <p class="item__dates">
-              <span lang="en">May 2016 – Nov 2017</span><span lang="sv">maj 2016 – nov. 2017</span>
-            </p>
+            <p class="item__dates">May 2016 – Nov 2017</p>
             <div class="item__main">
-              <h3 class="item__title">
-                <span lang="en">Full Stack Developer</span><span lang="sv">Full Stack Developer</span>
-              </h3>
-              <p class="item__org">
-                <span lang="en">Swedish Board of Agriculture</span><span lang="sv">Jordbruksverket</span>
-              </p>
-              <p class="item__text" lang="en">
+              <h3 class="item__title">Full Stack Developer</h3>
+              <p class="item__org">Swedish Board of Agriculture</p>
+              <p class="item__text">
                 Member of an agile team responsible for developing and maintaining several internal and
                 public-facing web applications. I worked across the full stack, from design to implementation.
-              </p>
-              <p class="item__text" lang="sv">
-                Medlem i ett agilt team med ansvar för utveckling och förvaltning av flera interna och externa
-                webbapplikationer. Jag arbetade med hela stacken, från design till implementation.
               </p>
               <ul class="tags">
                 <li>Java</li>
@@ -295,21 +278,13 @@
           </article>
 
           <article class="item">
-            <p class="item__dates">
-              <span lang="en">Sep 2015 – May 2016</span><span lang="sv">sep. 2015 – maj 2016</span>
-            </p>
+            <p class="item__dates">Sep 2015 – May 2016</p>
             <div class="item__main">
               <h3 class="item__title">Trainee</h3>
-              <p class="item__org">
-                <span lang="en">Swedish Board of Agriculture</span><span lang="sv">Jordbruksverket</span>
-              </p>
-              <p class="item__text" lang="en">
+              <p class="item__org">Swedish Board of Agriculture</p>
+              <p class="item__text">
                 Accepted to the IT department's trainee programme for recent graduates, with a focus on Java and
                 web development.
-              </p>
-              <p class="item__text" lang="sv">
-                Antagen till IT-avdelningens traineeprogram för nyutexaminerade, med inriktning på Java och
-                webbutveckling.
               </p>
               <ul class="tags">
                 <li>Java</li>
@@ -318,19 +293,12 @@
           </article>
 
           <article class="item">
-            <p class="item__dates">
-              <span lang="en">Apr 2014 – Jul 2015</span><span lang="sv">apr. 2014 – juli 2015</span>
-            </p>
+            <p class="item__dates">Apr 2014 – Jul 2015</p>
             <div class="item__main">
-              <h3 class="item__title">
-                <span lang="en">Consultant, part-time</span><span lang="sv">Konsult, deltid</span>
-              </h3>
+              <h3 class="item__title">Consultant, part-time</h3>
               <p class="item__org">StudentConsulting AB</p>
-              <p class="item__text" lang="en">
+              <p class="item__text">
                 Part-time assignments for a range of client companies alongside my university studies.
-              </p>
-              <p class="item__text" lang="sv">
-                Deltidsuppdrag hos olika kundföretag vid sidan av universitetsstudierna.
               </p>
             </div>
           </article>
@@ -338,36 +306,65 @@
       </section>
 
       <section class="sec sec--education" aria-labelledby="education-title">
-        <h2 id="education-title"><span lang="en">Education</span><span lang="sv">Utbildning</span></h2>
+        <h2 id="education-title">Education</h2>
         <div class="sec__body">
           <article class="item">
             <p class="item__dates">2012 – 2015</p>
             <div class="item__main">
-              <h3 class="item__title">
-                <span lang="en">Bachelor's degree, Systems Science</span>
-                <span lang="sv">Kandidatexamen, systemvetenskap</span>
-              </h3>
-              <p class="item__org">
-                <span lang="en">Linköping University</span><span lang="sv">Linköpings universitet</span>
-              </p>
+              <h3 class="item__title">Bachelor's degree, Systems Science</h3>
+              <p class="item__org">Linköping University</p>
             </div>
           </article>
         </div>
       </section>
 
       <section class="sec sec--projects" aria-labelledby="projects-title">
-        <h2 id="projects-title"><span lang="en">Side projects</span><span lang="sv">Egna projekt</span></h2>
+        <h2 id="projects-title">Side projects</h2>
         <div class="sec__body">
-          <p class="lede" lang="en">
+          <p class="lede">
             I enjoy thinking up app ideas. Some of them I turn into real apps, and some of those I publish. You can read
-            about a few of them and how they came to be in <a href="/portfolio/">my
-              portfolio</a>.
+            about how they came to be in <a href="https://kodsnickerboa.com/portfolio/">my portfolio</a>.
           </p>
-          <p class="lede" lang="sv">
-            Jag tycker om att klura på appidéer. En del av dem förverkligar jag, och en del av de dem publicerar jag. I
-            <a href="/portfolio/sv/">min portfolio</a> kan du läsa om några
-            av dem och hur de kom till.
-          </p>
+          <ul class="projects">
+            <li>
+              <a class="projects__name" href="https://kodsnickerboa.com/portfolio/#slotcars">Slotcars</a>
+              <span class="projects__text">Draw a circuit along real city streets and race slot cars on it, with up
+                to four players on one screen.</span>
+              <span class="projects__meta">iOS, Android and web · Flutter, OpenStreetMap data, Firebase</span>
+            </li>
+            <li>
+              <a class="projects__name" href="https://kodsnickerboa.com/portfolio/#patchlands-patchwise">Patchlands
+                and Patchwise</a>
+              <span class="projects__text">Two puzzle games, one playful and one minimalist, built on a shared game
+                engine.</span>
+              <span class="projects__meta">iOS and Android · Flutter, Firebase</span>
+            </li>
+            <li>
+              <a class="projects__name" href="https://kodsnickerboa.com/portfolio/#promopalsbali">Promo Pals Bali</a>
+              <span class="projects__text">A community guide to food and drink deals in Bali, kept current by its
+                users.</span>
+              <span class="projects__meta">iOS and Android · Flutter, Firebase</span>
+            </li>
+            <li>
+              <a class="projects__name" href="https://kodsnickerboa.com/portfolio/#fikakassan">Fikakassan</a>
+              <span class="projects__text">A till with Swish QR codes for club kiosks and bake sales, which works
+                offline and keeps everything on the device.</span>
+              <span class="projects__meta">Web · Flutter</span>
+            </li>
+            <li>
+              <a class="projects__name" href="https://kodsnickerboa.com/portfolio/#widasmattekasse">Widas
+                Mattekasse</a>
+              <span class="projects__text">A weekly kit of maths games for children and parents, with an admin area
+                for the teacher who writes them.</span>
+              <span class="projects__meta">Web prototype · Flutter, Firebase</span>
+            </li>
+            <li>
+              <a class="projects__name" href="https://kodsnickerboa.com/portfolio/#nutrimons">Nutrimons</a>
+              <span class="projects__text">A game that turns grocery barcodes into monsters you catch and battle in
+                augmented reality.</span>
+              <span class="projects__meta">Work in progress, iOS and Android · Flutter, Firebase, ARKit, ARCore</span>
+            </li>
+          </ul>
         </div>
       </section>
     </div>
@@ -378,7 +375,7 @@
     <span>kodsnickerboa.com/cv</span>
   </footer>
 
-  <script src="script.js" defer></script>
+  <script src="/cv/script.js" defer></script>
 </body>
 
 </html>

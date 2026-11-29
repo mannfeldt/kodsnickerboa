@@ -1,4 +1,4 @@
-/* Shared resets, language visibility and theme handling for the CV. */
+/* Shared resets and theme handling for the CV. Each language has its own page. */
 
 *,
 *::before,
@@ -7,12 +7,6 @@
 }
 
 [hidden] {
-  display: none !important;
-}
-
-/* Both languages are in the markup; the one that is not chosen is hidden. */
-html[data-lang="en"] [lang="sv"],
-html[data-lang="sv"] [lang="en"] {
   display: none !important;
 }
 
@@ -69,8 +63,8 @@ button {
   display: block;
 }
 
-/* Without JavaScript the controls do nothing, so they are not shown. */
-html:not(.js) .controls {
+/* Without JavaScript the theme toggle does nothing, so it is not shown. */
+html:not(.js) #theme-toggle {
   display: none;
 }
 
@@ -84,6 +78,7 @@ html:not(.js) .controls {
 
 @media print {
   @page {
+    size: A4;
     margin: 14mm 15mm;
   }
 
@@ -92,8 +87,8 @@ html:not(.js) .controls {
     color-scheme: light;
   }
 
-  .top,
-  .item {
+  .item,
+  .projects li {
     break-inside: avoid;
   }
 
@@ -151,7 +146,7 @@ body {
 
 .top__home:hover,
 .control:hover,
-.lang button:hover {
+.lang a:hover {
   color: var(--fg);
 }
 
@@ -166,14 +161,15 @@ body {
   gap: 0.6rem;
 }
 
-.lang button,
+.lang a,
 .control {
   padding: 0.3rem 0;
   font-weight: 500;
   letter-spacing: 0.02em;
+  text-decoration: none;
 }
 
-.lang button[aria-pressed="true"] {
+.lang a[aria-current="page"] {
   color: var(--fg);
   font-weight: 700;
 }
@@ -305,8 +301,20 @@ a:hover {
 
 .item__org,
 .item__text,
+.item__list,
 .item .tags {
   grid-column: 1 / -1;
+}
+
+.item__list {
+  margin-top: 0.4rem;
+  padding-left: 1.15rem;
+  list-style: disc;
+  text-wrap: pretty;
+}
+
+.item__list li + li {
+  margin-top: 0.15rem;
 }
 
 .item__org {
@@ -332,6 +340,31 @@ a:hover {
 
 .item .tags {
   margin-top: 0.6rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+/* ---------- Side projects ---------- */
+
+.projects {
+  margin-top: 1.1rem;
+}
+
+.projects li + li {
+  margin-top: 0.85rem;
+}
+
+.projects__name {
+  font-weight: 600;
+}
+
+.projects__name::after {
+  content: ".";
+}
+
+.projects__meta {
+  display: block;
+  margin-top: 0.1rem;
   color: var(--muted);
   font-size: 0.86rem;
 }
@@ -394,9 +427,23 @@ a:hover {
 }
 
 @media print {
+  /* A system font, not the Inter web font: Chrome writes the variable web font
+     into the PDF in pieces, and CV parsers then read the text as broken words. */
   body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-size: 10pt;
+    font-variant-ligatures: none;
     line-height: 1.45;
+  }
+
+  /* Label above its list, so the text reads label, skills, label, skills. */
+  .skills__group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* The navigation, language links and PDF link have no use on paper. */
+  .top {
+    display: none;
   }
 
   .cv,
@@ -416,8 +463,10 @@ a:hover {
     margin-top: 1.4rem;
   }
 
+  /* No letter-spacing: parsers would read the spaced heading as "E X P E R I E N C E". */
   .sec:not(.sec--contact) h2 {
     margin-bottom: 0.8rem;
+    letter-spacing: 0;
   }
 
   .item + .item {
