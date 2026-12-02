@@ -119467,7 +119467,6 @@ l=A.b(["\ud83c\udfc1 Slotcars Daily Challenge \xb7 "+b+" \xb7 "+o,"YOU \xb7 "+(n
 for(o=q.length,s=0;s<q.length;q.length===o||(0,A.x)(q),++s){r=q[s]
 n=r.a
 l.push(B.b.bc(A.b([B.e.a9s(r.b,2),n.d+" "+n.c,B.e.aM5(r.c,p)],k),"  "))}l.push("")
-l.push("Play the daily challenge")
 l.push(A.aaT("https","slotcars.kodsnickerboa.com","/c",A.ab(["daily",A.hk(a)],t.N,t.z)).gje())
 return B.b.bc(l,"\n")}}
 A.ahu.prototype={
