@@ -5,7 +5,7 @@
 // the cache first, so the till starts instantly and keeps working with no
 // or bad reception. A new deployment is picked up in the background and
 // used from the next start.
-const BUILD = '20261126194524'; // stamped by tool/build_web.sh
+const BUILD = '20261203140235'; // stamped by tool/build_web.sh
 const CACHE = `fikakassan-${BUILD}`;
 
 // The app shares its origin with other sites (kodsnickerboa.com hosts several
