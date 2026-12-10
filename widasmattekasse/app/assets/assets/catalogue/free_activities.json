@@ -1,0 +1,800 @@
+[
+  {
+    "id": "bilarna-parkerar",
+    "title": "Ett garage till varje bil",
+    "hook": "Bilarna är trötta – hjälp dem hitta var sitt garage!",
+    "emoji": "🚗",
+    "area": "antal",
+    "ageMin": 2,
+    "ageMax": 4,
+    "minutesMin": 3,
+    "minutesMax": 5,
+    "places": [
+      "hemma"
+    ],
+    "interests": [
+      "vehicles"
+    ],
+    "materials": [
+      "4–6 leksaksbilar som inte är små",
+      "kuddar, böcker eller skokartonger som garage"
+    ],
+    "intro": "Bygg lika många garage som det finns bilar av kuddar, böcker eller skokartonger och ställ bilarna i en kö bredvid.",
+    "steps": [
+      {
+        "text": "Låt barnet köra in bilarna en i taget, en bil i varje garage.",
+        "tip": ""
+      },
+      {
+        "text": "Kör ut alla bilar igen och ta bort ett garage medan barnet tittar; fråga om det finns ett garage till varje bil.",
+        "tip": ""
+      },
+      {
+        "text": "Låt barnet parkera igen och upptäcka att en bil blir utan plats, och hitta en lösning, till exempel att bygga ett nytt garage.",
+        "tip": ""
+      },
+      {
+        "text": "Lägg nästa gång till ett extra garage så att ett står tomt och låt barnet berätta vad som hänt.",
+        "tip": ""
+      },
+      {
+        "text": "Avsluta när alla bilar sover i var sitt garage och säg godnatt till dem.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Finns det ett garage till varje bil?",
+      "Vilken bil fick ingen plats?",
+      "Hur kan vi göra så att alla får sova?"
+    ],
+    "easier": "Använd bara tre bilar och tre garage och ändra antalet garage med ett åt gången.",
+    "harder": "Låt barnet gissa innan parkeringen om det kommer att bli en bil över eller ett tomt garage, och räkna sedan för att kolla.",
+    "mathBehind": "Varje bil får ett garage, och det är ett-till-ett-korrespondens. Barnet jämför två mängder genom att para ihop dem och ser direkt om den ena är större, utan att behöva räkna.",
+    "safety": "Använd bara bilar som är för stora för att stoppas i munnen. Se till att garagen av böcker eller kartonger inte står så högt att de kan rasa.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "bonspelet-i-aggkartongen",
+    "title": "Bönspelet i kartongen",
+    "hook": "Så bönor en i taget – och fånga motståndarens skörd!",
+    "emoji": "🎲",
+    "area": "antal",
+    "ageMin": 5,
+    "ageMax": 8,
+    "minutesMin": 10,
+    "minutesMax": 15,
+    "places": [
+      "hemma"
+    ],
+    "interests": [
+      "games"
+    ],
+    "materials": [
+      "en äggkartong",
+      "24 torra bönor, knappar eller småstenar"
+    ],
+    "intro": "Ställ äggkartongen på långsidan mellan er: de sex kopparna närmast barnet är barnets, de sex närmast dig är dina. Lägg två bönor i varje kopp.",
+    "steps": [
+      {
+        "text": "Den som börjar tar upp alla bönor ur en av sina egna koppar och sår dem en i taget i kopparna som följer, motsols runt kartongen.",
+        "tip": ""
+      },
+      {
+        "text": "Landar sista bönan i en tom kopp på den egna sidan fångar man den bönan och alla bönor i koppen mittemot. Fångsten läggs i en egen hög.",
+        "tip": ""
+      },
+      {
+        "text": "Turas om. Låt barnet tänka högt före varje drag: var hamnar sista bönan om jag tar den här koppen?",
+        "tip": ""
+      },
+      {
+        "text": "Spelet slutar när någon inte har några bönor kvar på sin sida. Den andra lägger då sina kvarvarande bönor i sin hög.",
+        "tip": ""
+      },
+      {
+        "text": "Räkna högarna tillsammans – den som har flest bönor vinner.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Var tror du att sista bönan hamnar?",
+      "Vilken kopp kan ge dig en fångst?",
+      "Hur många har du nu jämfört med mig?"
+    ],
+    "easier": "Spela utan fångst och med en böna per kopp: målet är bara att så och gissa var sista bönan landar innan man släpper den.",
+    "harder": "Låt barnet jämföra två eller tre möjliga drag och berätta varför det väljer ett av dem. Kontrollera efteråt att högarna tillsammans blir 24 bönor.",
+    "mathBehind": "Att så bönorna en i taget är att fördela en mängd över flera koppar. För att planera ett drag måste barnet räkna framåt: fem bönor betyder att sista bönan landar fem koppar bort. Till sist jämför ni mängder genom att räkna vem som har flest.",
+    "safety": "Bönor, knappar och småstenar kan sätta i halsen eller stoppas i näsa och öron – håll dem borta från yngre syskon. Torra bönor ska inte ätas, eftersom vissa råa bönor är giftiga.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "dag-och-natt-for-nallen",
+    "title": "Nallens dag och natt",
+    "hook": "Solen går upp – dags att väcka nallen!",
+    "emoji": "🧸",
+    "area": "mata",
+    "ageMin": 2,
+    "ageMax": 4,
+    "minutesMin": 3,
+    "minutesMax": 5,
+    "places": [
+      "hemma"
+    ],
+    "interests": [
+      "stories",
+      "space"
+    ],
+    "materials": [
+      "ett gosedjur",
+      "en liten filt eller handduk"
+    ],
+    "intro": "Ta fram ett gosedjur och gärna en liten filt eller handduk som täcke. Lägg nallen så att den ”sover” framför barnet.",
+    "steps": [
+      {
+        "text": "Börja med att ropa ”Solen går upp!” och låt barnet väcka nallen och hitta på en sak den gör på dagen, till exempel hoppar eller vinkar.",
+        "tip": ""
+      },
+      {
+        "text": "Säg ”Månen kommer!” och låt barnet bädda ner nallen under filten.",
+        "tip": ""
+      },
+      {
+        "text": "Fortsätt växla dag och natt, och fråga ibland vad som kommer sen innan du säger det.",
+        "tip": ""
+      },
+      {
+        "text": "Lura barnet en gång: säg ”Månen kommer!” två gånger i rad och vänta tills barnet protesterar och säger att det ska bli dag.",
+        "tip": ""
+      },
+      {
+        "text": "Räkna dagarna tillsammans och avsluta efter tre dagar när nallen somnar för natten.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Nu var det natt – vad kommer efter natten?",
+      "Vad vill nallen göra i dag?",
+      "Blev det rätt nu, eller lurade jag dig?"
+    ],
+    "easier": "Gör bara två dagar och låt bli att lura. Säg orden ”dag, natt, dag, natt” tillsammans medan barnet väcker och bäddar.",
+    "harder": "Lägg till en kväll mellan dag och natt (dag–kväll–natt) när nallen borstar tänderna, så att barnet håller reda på tre steg i stället för två.",
+    "mathBehind": "Dag och natt som turas om är ett AB-mönster som upprepas. Barnet övar på att förutsäga vad som kommer härnäst och att se när en upprepning bryts, vilket är en grund för både mönstertänkande och tidsuppfattning.",
+    "safety": "Låg risk. Lägg aldrig filten över barnets ansikte, bara över nallen.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "dela-ut-till-gosedjuren",
+    "title": "En till dig, en till dig",
+    "hook": "Gosedjuren vill ha lika många – kan du dela ut?",
+    "emoji": "🧸",
+    "area": "dela",
+    "ageMin": 2,
+    "ageMax": 4,
+    "minutesMin": 3,
+    "minutesMax": 5,
+    "places": [
+      "hemma"
+    ],
+    "interests": [
+      "games"
+    ],
+    "materials": [
+      "2 gosedjur",
+      "6–10 likadana saker, t.ex. skedar eller klossar"
+    ],
+    "intro": "Sätt två gosedjur bredvid varandra och lägg sakerna i en hög framför barnet. Ett jämnt antal, till exempel sex eller åtta, gör det lättast att dela lika.",
+    "steps": [
+      {
+        "text": "Berätta att gosedjuren vill ha lika många skedar eller klossar. Barnet delar ut en i taget och säger ”en till dig, en till dig”.",
+        "tip": ""
+      },
+      {
+        "text": "Kontrollera tillsammans: lägg gosedjurens saker i två rader bredvid varandra så att varje sak får en kompis mittemot.",
+        "tip": ""
+      },
+      {
+        "text": "Blir det ojämnt låter du gosedjuret med färre klaga med pipig röst: ”Jag fick färre!” Barnet rättar till det. Du kan också flytta en sak i smyg för att få igång klagandet.",
+        "tip": ""
+      },
+      {
+        "text": "Avsluta när båda gosedjuren har lika många och tackar barnet.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Hur kan vi se att båda fick lika många?",
+      "Vad ska vi göra så att nallen blir glad igen?"
+    ],
+    "easier": "Använd bara fyra saker och säg ”en till dig” tillsammans med barnet medan det delar ut.",
+    "harder": "Ge barnet ett udda antal, till exempel sju. Vad gör man med den som blir över? Barnet hittar på en rättvis lösning, till exempel att den läggs tillbaka i högen.",
+    "mathBehind": "Att dela ut en i taget är ett sätt att dela lika utan att behöva räkna. När sakerna läggs i par mittemot varandra syns det direkt om grupperna är lika stora – det kallas ett-till-ett-korrespondens.",
+    "safety": "Välj saker som är för stora för att få plats i munnen, eftersom tvååringar gärna smakar. Undvik vassa skedar eller klossar med lösa delar.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "elefantsteg-och-mussteg",
+    "title": "Elefant, mus, elefant",
+    "hook": "Kan du gå till soffan som en elefant och en mus – varannan gång?",
+    "emoji": "🐘",
+    "area": "monster",
+    "ageMin": 2,
+    "ageMax": 4,
+    "minutesMin": 3,
+    "minutesMax": 5,
+    "places": [
+      "hemma",
+      "ute"
+    ],
+    "interests": [
+      "animals"
+    ],
+    "materials": [],
+    "intro": "Låt barnet välja ett mål en bit bort, till exempel soffan eller ett träd. Visa ett tungt, stampande elefantkliv och ett pyttelitet mussteg på tå.",
+    "steps": [
+      {
+        "text": "Ställ er vid starten. Barnet säger ”elefant” och tar ett stort stampande kliv, säger sedan ”mus” och tassar ett litet steg.",
+        "tip": ""
+      },
+      {
+        "text": "Gå bredvid och fråga ”Vem kommer nu?” före varje steg. Kommer två elefanter i rad, fråga vem som egentligen skulle ha kommit.",
+        "tip": ""
+      },
+      {
+        "text": "Räkna gärna stegen högt tillsammans på vägen.",
+        "tip": ""
+      },
+      {
+        "text": "Vid målet vänder ni och går tillbaka med bara mussteg – och räknar igen.",
+        "tip": ""
+      },
+      {
+        "text": "Jämför till sist: vilken väg tog flest steg, och varför tror barnet att det blev så?",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Vem kommer nu – elefanten eller musen?",
+      "Varför tror du att det behövdes så många mussteg?"
+    ],
+    "easier": "Välj ett mål bara några steg bort och säg djuret tillsammans med barnet. Hoppa över räknandet – det räcker att känna att musen får gå länge.",
+    "harder": "Låt barnet gissa innan hur många mussteg det blir tillbaka och räkna sedan. Gå också sträckan med bara elefantkliv och jämför alla tre sätten.",
+    "mathBehind": "Stort–litet–stort–litet är ett AB-mönster som barnet håller med kroppen. När samma sträcka går med olika stora steg möter barnet en tidig idé om mätning: ju mindre steget är, desto fler steg behövs.",
+    "safety": "Gå på en fri yta utan saker att snubbla över. Inomhus är strumpor hala när man stampar – gå hellre barfota eller i skor.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "halsband-av-pasta",
+    "title": "Pastahalsbandet",
+    "hook": "Penne, makaron, penne, makaron – gör ett halsband som går runt!",
+    "emoji": "🧱",
+    "area": "monster",
+    "ageMin": 4,
+    "ageMax": 7,
+    "minutesMin": 10,
+    "minutesMax": 15,
+    "places": [
+      "hemma"
+    ],
+    "interests": [
+      "building"
+    ],
+    "materials": [
+      "två sorters torr pasta med hål, t.ex. penne och makaroner",
+      "ett snöre eller garn",
+      "tejp runt snörets ände"
+    ],
+    "intro": "Linda tejp runt snörets ena ände så att den blir stel som en nål, och knyt en stor knut i andra änden. Lägg de två pastasorterna i var sin hög.",
+    "steps": [
+      {
+        "text": "Låt barnet välja de två pastasorterna och börja trä – en av varje, varannan gång.",
+        "tip": ""
+      },
+      {
+        "text": "Fråga då och då vad som kommer härnäst, och kolla raden tillsammans genom att peka och säga sorterna högt.",
+        "tip": ""
+      },
+      {
+        "text": "Prova längden genom att hålla snöret runt barnets huvud. Räcker det för att gå över huvudet med lite marginal? Trä mer om det behövs.",
+        "tip": ""
+      },
+      {
+        "text": "Titta innan du knyter: möts mönstret fint vid knuten, eller hamnar två likadana bredvid varandra? Lägg till eller ta bort en bit så att det går jämnt ut.",
+        "tip": ""
+      },
+      {
+        "text": "Knyt ihop med en dubbelknut och låt barnet bära sitt halsband.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Vilken sort kommer nu?",
+      "Hur långt måste det bli för att gå över ditt huvud?",
+      "Möts mönstret där vi knyter?"
+    ],
+    "easier": "Välj pasta med stora hål och gör ett armband i stället, fortfarande med varannan sort. Håll i snöret medan barnet trär.",
+    "harder": "Låt barnet gissa innan hur många pastabitar som behövs och räkna sedan. Fundera tillsammans: varför måste det vara lika många av varje sort för att mönstret ska mötas vid knuten?",
+    "mathBehind": "Varannan sort är ett AB-mönster. När halsbandet knyts till en ring blir mönstret bara jämnt om det finns lika många av varje sort, alltså ett jämnt antal bitar totalt. Barnet uppskattar också längd genom att prova mot huvudet.",
+    "safety": "Torr pasta är små delar som kan sätta i halsen – håll den borta från yngre syskon. Ett halsband kan fastna och strama, så ta av det vid sömn och klätterlek och knyt det så att det går lätt över huvudet.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "jorden-snurrar",
+    "title": "Dag och natt på bollen",
+    "hook": "Ficklampan är solen – är det dag eller natt hemma hos oss?",
+    "emoji": "⚽",
+    "area": "mata",
+    "ageMin": 5,
+    "ageMax": 8,
+    "minutesMin": 6,
+    "minutesMax": 10,
+    "places": [
+      "hemma"
+    ],
+    "interests": [
+      "space"
+    ],
+    "materials": [
+      "en ficklampa",
+      "en boll",
+      "en tejpbit som markerar 'här bor vi'"
+    ],
+    "intro": "Sätt tejpbiten på bollen som markering för ”här bor vi”. Dra för gardinerna eller släck lampan, och håll själv ficklampan stilla som solen.",
+    "steps": [
+      {
+        "text": "Lys med ficklampan mot bollen. Barnet håller bollen och snurrar den långsamt runt, precis som jorden.",
+        "tip": ""
+      },
+      {
+        "text": "Säg ”dag” när tejpbiten är i ljuset och ”natt” när den är i skuggan. Barnet säger med: dag, natt, dag, natt.",
+        "tip": ""
+      },
+      {
+        "text": "Räkna varven tillsammans – ett helt varv är en dag och en natt.",
+        "tip": ""
+      },
+      {
+        "text": "Fråga innan barnet snurrar vidare: när blir det mörkt vid tejpen? Låt barnet stanna precis innan och kolla.",
+        "tip": ""
+      },
+      {
+        "text": "Avsluta när det är natt vid tejpen – då ”sover” ni en stund och låtsassnarkar.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Är det dag eller natt hemma hos oss nu?",
+      "Hur många dagar har gått om vi snurrat tre varv?"
+    ],
+    "easier": "Låt barnet bara snurra och säga dag eller natt, utan att räkna varven.",
+    "harder": "Låt barnet förutsäga hur många nätter det blir på fem varv. Fundera också på var på bollen det är dag när det är natt vid tejpen.",
+    "mathBehind": "Dag–natt–dag–natt är ett AB-mönster som upprepas för varje varv. Att räkna varv som dagar är ett första sätt att mäta tid i återkommande cykler. Barnet ser också att ljuset bara når ena halvan av ett klot åt gången.",
+    "safety": "Lys aldrig någon i ögonen med ficklampan. Plocka undan saker från golvet innan ni släcker, så att ingen snubblar i mörkret.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "klapp-och-klappsvar",
+    "title": "Klapp och knäsvar",
+    "hook": "Du klappar, barnet svarar på knäna – tillsammans blir det en låt!",
+    "emoji": "👏",
+    "area": "monster",
+    "ageMin": 2,
+    "ageMax": 4,
+    "minutesMin": 2,
+    "minutesMax": 4,
+    "places": [
+      "hemma",
+      "sprang"
+    ],
+    "interests": [
+      "music"
+    ],
+    "materials": [],
+    "intro": "Ingenting behövs, bara händer och knän. Sitt mitt emot eller bredvid varandra och visa en gång hur det låter – i ett väntrum klappar ni lätt och tyst.",
+    "steps": [
+      {
+        "text": "Klappa händerna en gång och låt barnet svara med att klappa sig själv på knäna en gång. Fortsätt: klapp, knä, klapp, knä.",
+        "tip": ""
+      },
+      {
+        "text": "Byt tempo – långsamt som en snigel, sedan snabbt som en kanin. Barnet försöker hinna med sitt knäklapp i luckan.",
+        "tip": ""
+      },
+      {
+        "text": "Lyssna tillsammans: blev det klapp–knä hela tiden, eller krockade ni? Skratta åt krockarna och börja om.",
+        "tip": ""
+      },
+      {
+        "text": "Byt roller så att barnet klappar händerna och du svarar på knäna.",
+        "tip": ""
+      },
+      {
+        "text": "Avsluta med en ”låt” på tio par där den allra sista klappen är viskande tyst.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Hinner du svara när jag är en snabb kanin?",
+      "Vems tur är det nu – händerna eller knäna?"
+    ],
+    "easier": "Håll samma lugna takt hela tiden och säg ”klapp” och ”knä” högt tillsammans medan ni gör rörelserna.",
+    "harder": "Låt barnet leda och byta tempo mitt i låten utan förvarning – nu är det du som måste hänga med. Prova också att blunda och bara lyssna efter luckan.",
+    "mathBehind": "Klapp–knä är två delar som upprepas, ett så kallat AB-mönster. Barnet förutser vad som kommer härnäst och märker när mönstret bryts. Att hålla mönstret i olika tempon tränar känslan för jämn takt, som senare hjälper när man räknar i rytm.",
+    "safety": "Låg risk. I bilen ska föraren inte vara med utan fokusera på körningen – leken är för en vuxen som sitter bredvid barnet, och barnet sitter fastspänt hela tiden.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "lekdegsbullar-till-alla",
+    "title": "Rättvisa lekdegsbullar",
+    "hook": "Gästerna kommer på fika – räcker bullarna lika till alla?",
+    "emoji": "🍎",
+    "area": "dela",
+    "ageMin": 3,
+    "ageMax": 5,
+    "minutesMin": 8,
+    "minutesMax": 12,
+    "places": [
+      "hemma"
+    ],
+    "interests": [
+      "cooking"
+    ],
+    "materials": [
+      "lekdeg",
+      "2–3 tallrikar"
+    ],
+    "intro": "Ställ fram två eller tre tallrikar, en till varje låtsasgäst, och lägg en stor klump lekdeg på bordet. Hitta gärna på tillsammans vem som kommer på fika.",
+    "steps": [
+      {
+        "text": "Låt barnet dela den stora klumpen i lika många delar som det finns tallrikar. Med två tallrikar blir det på mitten.",
+        "tip": ""
+      },
+      {
+        "text": "Jämför delarna genom att hålla dem bredvid varandra. Är någon större? Nyp av lite och flytta tills de ser lika stora ut.",
+        "tip": ""
+      },
+      {
+        "text": "Barnet rullar bullar av varje del och lägger dem på tallrikarna. Fråga vems bulle som är störst och hur det kan bli rättvist.",
+        "tip": ""
+      },
+      {
+        "text": "Räkna bullarna på varje tallrik tillsammans – har alla lika många?",
+        "tip": ""
+      },
+      {
+        "text": "Låtsasgrädda bullarna med ett ”pling!” och servera dem till gästerna.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Hur vet vi att delarna är lika stora?",
+      "Vems bulle är störst – hur gör vi det rättvist?"
+    ],
+    "easier": "Använd bara två tallrikar och dela klumpen på mitten tillsammans. Barnet rullar en bulle till varje tallrik.",
+    "harder": "Använd tre tallrikar – att dela i tre lika delar är knepigare än på mitten. Låt barnet också gissa innan hur många bullar varje del räcker till.",
+    "mathBehind": "Barnet delar en helhet i lika stora delar och jämför storlek med ögon och händer, en början till att förstå halvor och tredjedelar. När bullarna fördelas på tallrikarna övar barnet att dela lika i antal – och ni kan upptäcka att lika många bullar inte är rättvist om bullarna är olika stora.",
+    "safety": "Lekdeg ska inte ätas; hemgjord lekdeg innehåller mycket salt och ofta vetemjöl, så tänk på allergier. Lek vid ett bord som är lätt att torka av, eftersom degen smular.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "lovmosaiken",
+    "title": "Schackrutor av löv",
+    "hook": "Kan vi göra ett rutmönster av löv på marken?",
+    "emoji": "🍂",
+    "area": "form",
+    "ageMin": 5,
+    "ageMax": 8,
+    "minutesMin": 10,
+    "minutesMax": 15,
+    "places": [
+      "ute"
+    ],
+    "interests": [
+      "nature"
+    ],
+    "materials": [
+      "löv i två färger, eller löv och stenar"
+    ],
+    "intro": "Samla löv i två färger, eller löv och stenar, och leta upp en plan plats på marken.",
+    "steps": [
+      {
+        "text": "Lägg första raden tillsammans: rött, gult, rött, gult.",
+        "tip": ""
+      },
+      {
+        "text": "Låt barnet lägga nästa rad och påminn om att raden ska börja med den andra sorten.",
+        "tip": ""
+      },
+      {
+        "text": "Fortsätt tills det är fyra rader och be barnet leta efter mönster – titta särskilt på snedlinjerna.",
+        "tip": ""
+      },
+      {
+        "text": "Byt i smyg plats på två löv och låt barnet hitta och rätta felet.",
+        "tip": ""
+      },
+      {
+        "text": "Avsluta med att ställa er upp och titta på mosaiken uppifrån.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Vad ser du om du följer en sned linje?",
+      "Hur vet man vilken sort som ska ligga här?",
+      "Kan du hitta felet jag gjorde?"
+    ],
+    "easier": "Gör bara två eller tre rader och lägg första löv i varje rad själv så att barnet kan fortsätta.",
+    "harder": "Gör mosaiken större, sex gånger sex, eller låt barnet förutse vilken sort som hamnar i ett hörn innan ni lagt dit den.",
+    "mathBehind": "Mosaiken är ett mönster där två sorter kommer varannan gång både i rader och kolumner. Barnet upptäcker att samma sort bildar snedlinjer och kan använda regeln för att hitta fel.",
+    "safety": "Plocka bara löv och stenar från marken, inte från buskar som kan vara giftiga. Tvätta händerna efteråt.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "strumppendeln",
+    "title": "Tick-tack-strumpan",
+    "hook": "Gör en pendel av en strumpa – och få den att hålla takten!",
+    "emoji": "🧦",
+    "area": "mata",
+    "ageMin": 5,
+    "ageMax": 8,
+    "minutesMin": 6,
+    "minutesMax": 10,
+    "places": [
+      "hemma"
+    ],
+    "interests": [
+      "music"
+    ],
+    "materials": [
+      "en strumpa med en ihoprullad strumpa i tån",
+      "ett snöre (ca 1 meter)"
+    ],
+    "intro": "Knyt snöret runt strumpan ovanför den ihoprullade strumpan i tån, så att tån blir en tyngd. Håll i snörets ände så att strumpan hänger fritt.",
+    "steps": [
+      {
+        "text": "Släpp iväg strumpan försiktigt. Säg ”tick” när den är åt ena hållet och ”tack” när den är åt andra, och låt barnet säga med.",
+        "tip": ""
+      },
+      {
+        "text": "Sjung en kort vers, till exempel ur ”Blinka lilla”, medan barnet räknar svängningarna.",
+        "tip": ""
+      },
+      {
+        "text": "Fråga: blir det fortare eller långsammare om snöret är kortare? Låt barnet gissa, ta ett kortare tag i snöret och testa.",
+        "tip": ""
+      },
+      {
+        "text": "Använd pendeln som taktmätare och sjung i takt med tick–tack. Prova olika längder och hör vilken som passar sången.",
+        "tip": ""
+      },
+      {
+        "text": "Avsluta när ni hittat ”rätt” längd och sjunger hela versen i takt med pendeln.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Blir det fortare eller långsammare med kortare snöre?",
+      "Hur många tick–tack hann vi under versen?"
+    ],
+    "easier": "Säg bara tick–tack i takt med pendeln och prova en lång och en kort längd, en gång var. Barnet känner efter vilken som går fortast.",
+    "harder": "Räkna svängningarna under samma vers med tre olika längder och ordna längderna från snabbast till långsammast. Kan barnet förutse ungefär hur många svängningar nästa längd ger?",
+    "mathBehind": "Tick–tack är ett AB-mönster i tid: pendeln växlar mellan två lägen i jämn takt. När barnet räknar svängningar under en vers mäter det tid i egna enheter, och att kortare snöre ger snabbare svängningar är något barnet kan förutsäga och sedan testa.",
+    "safety": "Snöret ska aldrig runt halsen eller lindas hårt runt fingrarna. Sväng i ett fritt utrymme så att strumpan inte slår i ansikten, lampor eller prydnadssaker.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "tre-smorgasar-till-fyra",
+    "title": "Tre mackor, fyra magar",
+    "hook": "Tre smörgåsar och fyra hungriga – hur delar vi rättvist?",
+    "emoji": "🥪",
+    "area": "dela",
+    "ageMin": 6,
+    "ageMax": 8,
+    "minutesMin": 6,
+    "minutesMax": 10,
+    "places": [
+      "hemma"
+    ],
+    "interests": [
+      "cooking"
+    ],
+    "materials": [
+      "3 papper som 'smörgåsar'",
+      "en sax"
+    ],
+    "intro": "Lägg fram tre papper som smörgåsar och saxen. Berätta att fyra personer är hungriga och att alla ska få lika mycket.",
+    "steps": [
+      {
+        "text": "Fråga barnet hur man kan dela tre smörgåsar på fyra, och låt hen prova idéer.",
+        "tip": ""
+      },
+      {
+        "text": "Låt barnet vika eller klippa papperen, till exempel i halvor eller fjärdedelar.",
+        "tip": ""
+      },
+      {
+        "text": "Lägg ut bitarna i fyra högar och jämför: har alla fått lika mycket?",
+        "tip": ""
+      },
+      {
+        "text": "Prova sedan att dela två smörgåsar mellan tre personer.",
+        "tip": ""
+      },
+      {
+        "text": "Avsluta med att göra en plan för hur ni ska dela vid en riktig måltid.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Hur mycket får var och en?",
+      "Fanns det något annat sätt att dela?"
+    ],
+    "easier": "Börja med två smörgåsar till fyra personer, så att varje person får en halva.",
+    "harder": "Prova fem smörgåsar till fyra personer, eller jämför vilket sätt att klippa ger färst bitar.",
+    "mathBehind": "När tre smörgåsar delas på fyra får var och en tre fjärdedelar. Barnet upptäcker bråk och att samma andel kan nås på olika sätt, till exempel en halva och en fjärdedel.",
+    "safety": "Använd en barnsax med rundade spetsar och visa hur man håller den. Den vuxna är med hela tiden när barnet klipper.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "upp-och-ner-muggarna",
+    "title": "Vänd två i taget",
+    "hook": "Alla muggar ska stå rätt – men du får bara vända två åt gången!",
+    "emoji": "🥤",
+    "area": "logik",
+    "ageMin": 6,
+    "ageMax": 8,
+    "minutesMin": 4,
+    "minutesMax": 7,
+    "places": [
+      "hemma"
+    ],
+    "interests": [
+      "mysteries"
+    ],
+    "materials": [
+      "6 plastmuggar"
+    ],
+    "intro": "Ställ sex muggar på rad: rättvänd, upp och ner, rättvänd, upp och ner, rättvänd, upp och ner. Förklara regeln: i varje drag vänder man exakt två muggar.",
+    "steps": [
+      {
+        "text": "Låt barnet försöka få alla muggar rättvända. Påminn om regeln: alltid två muggar per drag, varken fler eller färre.",
+        "tip": ""
+      },
+      {
+        "text": "Räkna efter varje drag hur många som står upp och ner. Låt barnet hålla på en stund – det är meningen att det ska vara klurigt.",
+        "tip": ""
+      },
+      {
+        "text": "Om barnet kör fast, fråga: hur många stod upp och ner från början, och vilka antal kan det bli efter ett drag?",
+        "tip": ""
+      },
+      {
+        "text": "Börja om med bara två muggar upp och ner – nu går det! Prova sedan tvärtom: börja med alla rättvända och försök få dem varannan rättvänd, varannan upp och ner. Med sex muggar går det inte, men med fyra går det – varför?",
+        "tip": ""
+      },
+      {
+        "text": "Avsluta när barnet kan säga innan det börjar om ett startläge går att lösa.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Hur många står upp och ner nu?",
+      "Varför tror du att det inte går den här gången?",
+      "Kan du säga om det här går innan du börjar?"
+    ],
+    "easier": "Börja med två muggar upp och ner så att barnet lyckas först, och prova sedan tre upp och ner för att se vad som händer.",
+    "harder": "Låt barnet ställa upp startlägen åt dig och säga om de går innan du provar. Fundera sedan: skulle det gå med tre upp och ner om regeln i stället var tre muggar per drag?",
+    "mathBehind": "När man vänder två muggar ändras antalet upp och ner med två, eller inte alls om man vänder en av varje sort. Därför förblir ett udda antal udda och kan aldrig bli noll. Det kallas paritet – udda och jämnt – och är ett sätt att visa att något är omöjligt.",
+    "safety": "Låg risk. Använd plastmuggar så att inget går sönder om de välter eller hamnar på golvet.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  },
+  {
+    "id": "vilken-hand-ar-den-i",
+    "title": "Höger eller vänster näve?",
+    "hook": "Var gömmer sig servetten? Kan du knäcka mitt hemliga knep?",
+    "emoji": "🔍",
+    "area": "logik",
+    "ageMin": 2,
+    "ageMax": 4,
+    "minutesMin": 2,
+    "minutesMax": 4,
+    "places": [
+      "sprang",
+      "hemma"
+    ],
+    "interests": [
+      "mysteries"
+    ],
+    "materials": [
+      "en hopknycklad servett eller annan mjuk sak som ryms i en vuxenhand"
+    ],
+    "intro": "Knyckla ihop en servett eller ta en annan mjuk sak som ryms i handen. Sätt dig mitt emot barnet.",
+    "steps": [
+      {
+        "text": "Göm saken bakom ryggen och visa två knutna nävar – byt i hemlighet hand varannan gång: vänster, höger, vänster.",
+        "tip": ""
+      },
+      {
+        "text": "Låt barnet peka på en näve och öppna den så barnet ser om det stämde.",
+        "tip": ""
+      },
+      {
+        "text": "Efter några omgångar, fråga om barnet kan lista ut var den hamnar nästa gång, och låt barnet förklara hur.",
+        "tip": ""
+      },
+      {
+        "text": "Byt roller så att barnet gömmer och du gissar.",
+        "tip": ""
+      },
+      {
+        "text": "Avsluta när barnet har gissat rätt tre gånger med hjälp av knepet.",
+        "tip": ""
+      }
+    ],
+    "questions": [
+      "Kan du lista ut var den är nästa gång?",
+      "Var var den förra gången?",
+      "Hur visste du det?"
+    ],
+    "easier": "Säg högt när du gömmer: ”Nu den här handen, nu den andra.” Ett rätt svar räcker för att avsluta.",
+    "harder": "Byt till ett nytt knep, till exempel två gånger i samma hand och sedan byte, och låt barnet upptäcka den nya regeln.",
+    "mathBehind": "I början är det en ren gissning med två lika troliga svar. När barnet märker att handen växlar varannan gång blir det ett AB-mönster som gör det möjligt att förutsäga – barnet går från slump till regel.",
+    "safety": "Använd en mjuk sak som inte är så liten att den kan sväljas. Leken är tyst och lätt att avbryta, så den passar bra i ett väntrum.",
+    "status": "published",
+    "createdAt": 1763769600000,
+    "updatedAt": 1763769600000,
+    "syncAt": 1763769600000,
+    "free": true
+  }
+]
