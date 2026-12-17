@@ -59,8 +59,14 @@ scripts/build-slotcars.sh
 ```
 
 The script runs `flutter build web --release --base-href /slotcars/
---no-web-resources-cdn` in the Slotcars project and copies `build/web/` into
-`slotcars/`. Commit the result; Cloudflare Pages serves it as is.
+--no-web-resources-cdn` in the Slotcars project and stages the output in a temporary directory.
+It runs `tool/fingerprint_web.py` with Python 3 before copying into `slotcars/`.
+Commit the entire result, including new and removed script filenames.
+
+The HTML references a content-hashed loader, which references a content-hashed
+game bundle. The root `_headers` makes browsers revalidate HTML and fixed-name
+assets on load. Keep Cloudflare Browser TTL set to respect origin headers for
+`/slotcars/*` and avoid rules that cache the HTML across deployments.
 
 - `--base-href /slotcars/` is required. Without it the game looks for its
   files at the site root and shows a blank page.
@@ -69,7 +75,7 @@ The script runs `flutter build web --release --base-href /slotcars/
 - `slotcars/privacy/` is written by hand and is not part of the build. The
   script leaves it alone.
 - Everything else in `slotcars/` is generated and is replaced on every run:
-  `index.html`, `flutter_bootstrap.js`, `flutter.js`, `main.dart.js`,
+  `index.html`, `flutter_bootstrap.<hash>.js`, `flutter.js`, `main.dart.<hash>.js`,
   `flutter_service_worker.js`, `manifest.json`, `version.json`, `favicon.png`,
   `icons/`, `assets/` and `canvaskit/`.
 - The script leaves out debug symbols and the `skwasm` and `wimp` renderers.
