@@ -22,12 +22,14 @@ Connect this repository to Cloudflare Pages and use these settings:
 - Root directory: `/`
 
 The main page is `index.html`. The app privacy policies are at
-`patchlands/privacy/`, `patchwise/privacy/`, `slotcars/privacy/` and
-`flytime/privacy/`. Patchwise
+`patchlands/privacy/`, `patchwise/privacy/`, `slotcars/privacy/`,
+`flytime/privacy/` and `pogosky/privacy/`. Patchwise
 reuses the Patchlands policy with its own app name and URL, and the same privacy
 contact. Slotcars has its own policy (the game is offline and sends nothing) and
 the contact hello.slotcars@kodsnickerboa.com. Flytime is the same kind of game
-and policy, with the contact hello.flytime@kodsnickerboa.com.
+and policy, with the contact hello.flytime@kodsnickerboa.com. Pogosky uses
+Firebase, so its policy says what is sent; the contact is
+hello.pogosky@kodsnickerboa.com.
 
 The Patchlands download link is `/patchlands/download`. It redirects Android
 devices to Google Play and all other devices (including iOS, desktop, and

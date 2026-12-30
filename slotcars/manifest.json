@@ -3,7 +3,7 @@
     "short_name": "Slotcars",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#F6F1E7",
+    "background_color": "#1B1A26",
     "theme_color": "#1B1A26",
     "description": "Trace a loop through real city streets and race toy slot cars on it.",
     "orientation": "any",
